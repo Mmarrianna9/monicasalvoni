@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Palette esclusiva estratta dal Logo */
+  --color-logo-primary: #0F8B8D;   /* Verde turchese / smeraldo dell'Om */
+  --color-logo-light: #9DE0AD;     /* Verde acqua chiaro del bordo superiore */
+  --color-logo-dark: #133C37;      /* Verde scuro per testi e scritte del logo */
+  --color-logo-surface: #F4F9F8;   /* Superficie chiara neutra intonata al verde */
+  --color-logo-white: #FFFFFF;     /* Sfondo base puro */
+
+  /* Alias semantici aggiornati così non restano riferimenti a sabbia/terracotta */
+  --color-sand: #FFFFFF;
+  --color-sand-dark: #F4F9F8;
+  --color-sage: #9DE0AD;
+  --color-sage-dark: #133C37;
+  --color-clay: #0F8B8D;
+  --color-ink: #133C37;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--color-logo-white);
+  color: var(--color-logo-dark);
+  font-family: var(--font-sans);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
