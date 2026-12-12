@@ -4,6 +4,7 @@ import Footer from "./components/layout/Footer";
 import Hero from "./components/sections/Hero";
 import About from "./components/sections/About";
 import StylesGrid from "./components/sections/StylesGrid";
+import Testimonials from "./components/sections/Testimonials";
 import WhatsAppFloat from "./components/ui/WhatsAppFloat";
 import ModalBooking from "./components/ui/ModalBooking";
 
@@ -39,6 +40,9 @@ export default function App() {
 
         {/* Come funzionano le lezioni & Modalità */}
         <StylesGrid onOpenBooking={handleOpenBooking} />
+
+        {/* Testimonianze degli allievi */}
+        <Testimonials />
 
         {/* Sezione Prima Prova Gratuita (senza date fisse, sempre valida) */}
         <section id="contatti" className="max-w-5xl mx-auto px-4 sm:px-6 py-14 sm:py-20">

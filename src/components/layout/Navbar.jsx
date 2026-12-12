@@ -5,12 +5,13 @@ import logo from "../../assets/Logo.svg";
 export default function Navbar({ onOpenBooking }) {
   const [open, setOpen] = useState(false);
 
-  const links = [
-    { label: "Chi Sono", href: "#chi-sono" },
-    { label: "Il Mio Percorso", href: "#percorso" },
-    { label: "Le Lezioni", href: "#lezioni" },
-    { label: "Contatti", href: "#contatti" },
-  ];
+ const links = [
+  { label: "Chi Sono", href: "#chi-sono" },
+  { label: "Il Mio Percorso", href: "#percorso" },
+  { label: "Le Lezioni", href: "#lezioni" },
+  { label: "Testimonianze", href: "#testimonianze" },
+  { label: "Contatti", href: "#contatti" },
+];
 
   const handleBookClick = () => {
     setOpen(false);
@@ -38,7 +39,7 @@ export default function Navbar({ onOpenBooking }) {
         </a>
 
         {/* Menu Desktop */}
-        <nav className="hidden md:flex items-center gap-7">
+       <nav className="hidden lg:flex items-center gap-5 xl:gap-7 whitespace-nowrap">
           {links.map((link) => (
             <a
               key={link.href}
@@ -62,7 +63,7 @@ export default function Navbar({ onOpenBooking }) {
           type="button"
           onClick={() => setOpen(!open)}
           aria-label="Apri menu"
-          className="md:hidden p-2 rounded-lg text-[#133C37] hover:bg-[#F4F9F8] shrink-0"
+          className="lg:hidden p-2 rounded-lg text-[#133C37] hover:bg-[#F4F9F8] shrink-0"
         >
           {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
         </button>
@@ -70,7 +71,7 @@ export default function Navbar({ onOpenBooking }) {
 
       {/* Menu Mobile */}
       {open && (
-        <div className="md:hidden bg-white border-b border-[#0F8B8D]/15 px-4 sm:px-6 py-5 space-y-4">
+<div className="lg:hidden bg-white border-b border-[#0F8B8D]/15 px-4 sm:px-6 py-5 space-y-4">
           {links.map((link) => (
             <a
               key={link.href}

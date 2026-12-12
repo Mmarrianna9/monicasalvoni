@@ -36,7 +36,7 @@ export default function Footer() {
       </div>
 
       <div className="max-w-6xl mx-auto px-4 sm:px-6 mt-8 pt-6 border-t border-white/10 text-xs text-[#F4F9F8]/60 flex flex-col sm:flex-row justify-between gap-2">
-        <span>© {new Date().getFullYear()} Facciamo Yoga Insieme — Monica</span>
+        <span>© {new Date().getFullYear()} Facciamo Yoga Insieme — Monica Salvoni</span>
         <span>Hatha Yoga • Lezioni individuali, in classe e online</span>
       </div>
     </footer>

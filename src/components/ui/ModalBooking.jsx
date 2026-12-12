@@ -1,25 +1,24 @@
 import React, { useState, useEffect } from "react";
 import Button from "./Button";
 
-const DATES_OPTIONS = [
-  "Domenica 29/11 (09:15 - 10:30)",
-  "Domenica 06/12 (09:15 - 10:30)",
-  "Domenica 13/12 (09:15 - 10:30)",
+const SLOTS = [
+  "Martedì (09:30 - 10:45)",
+  "Domenica (09:15 - 10:30)",
 ];
 
 export default function ModalBooking({
   isOpen,
   onClose,
-  defaultDate = DATES_OPTIONS[0],
+  defaultDate = "",
 }) {
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
-  const [selectedDate, setSelectedDate] = useState(defaultDate);
+  const [selectedSlot, setSelectedSlot] = useState("");
   const [notes, setNotes] = useState("");
 
   useEffect(() => {
-    setSelectedDate(defaultDate);
-  }, [defaultDate]);
+    if (isOpen) setSelectedSlot(SLOTS.includes(defaultDate) ? defaultDate : "");
+  }, [isOpen, defaultDate]);
 
   useEffect(() => {
     const handleKeyDown = (e) => {
@@ -41,7 +40,7 @@ export default function ModalBooking({
     e.preventDefault();
     const message = [
       "Ciao Monica! Vorrei prenotare il mio posto per la PRIMA PROVA GRATUITA di Facciamo Yoga Insieme (Via San Lazzaro, Treviso).",
-      `• Data: ${selectedDate}`,
+      `• Giorno e orario: ${selectedSlot}`,
       name.trim() ? `• Nome: ${name.trim()}` : null,
       phone.trim() ? `• Telefono: ${phone.trim()}` : null,
       notes.trim() ? `• Note: ${notes.trim()}` : null,
@@ -95,18 +94,20 @@ export default function ModalBooking({
         <form onSubmit={handleSubmit} className="space-y-4">
           <div>
             <label
-              htmlFor="booking-date"
+              htmlFor="booking-slot"
               className="block text-sm font-medium text-ink mb-1.5"
             >
-              Scegli la domenica di prova
+              Scegli il giorno e l’orario della prova
             </label>
             <select
-              id="booking-date"
-              value={selectedDate}
-              onChange={(e) => setSelectedDate(e.target.value)}
+              id="booking-slot"
+              required
+              value={selectedSlot}
+              onChange={(e) => setSelectedSlot(e.target.value)}
               className="w-full rounded-xl bg-sand-dark/60 border border-sage/25 px-4 py-3 text-sm text-ink focus:outline-none focus:border-sage"
             >
-              {DATES_OPTIONS.map((opt) => (
+              <option value="" disabled>Seleziona giorno e orario</option>
+              {SLOTS.map((opt) => (
                 <option key={opt} value={opt}>
                   {opt}
                 </option>

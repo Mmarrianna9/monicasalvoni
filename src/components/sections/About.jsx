@@ -32,7 +32,7 @@ export default function About() {
             </p>
 
             <p className="text-sm sm:text-base text-[#133C37]/80 leading-relaxed">
-              Mi rivolgo anche a uomini, persone giovani o chi si avvicina allo yoga per la prima volta: a chi desidera stare meglio, a chi si sente rigido o fuori allenamento e a chi cerca uno spazio per ritrovare forza, flessibilità e ascolto.
+              Mi rivolgo anche a uomini, persone giovani o chi si avvicina allo yoga per la prima volta: a chi desidera stare meglio, a chi si sente rigido o fuori allenamento e  a chi cerca uno spazio per ritrovare forza, flessibilità e ascolto.
             </p>
 
             <div className="p-4 sm:p-5 rounded-2xl bg-[#F4F9F8] border-l-4 border-[#0F8B8D] text-[#133C37] text-sm sm:text-base leading-relaxed">
@@ -62,7 +62,7 @@ export default function About() {
               </p>
 
               <p className="text-sm sm:text-base text-[#133C37]/80 leading-relaxed">
-                Lo yoga è entrato nella mia vita inizialmente per prendermi cura del corpo e si è trasformato in qualcosa di molto più grande: mi ha insegnato ad ascoltarmi, a rispettarmi, a riconoscere i miei limiti senza considerarli ostacoli e a scoprire una forza che non sapevo di avere, dentro e fuori dal tappetino.
+                Lo yoga è entrato nella mia vita inizialmente per prendermi cura del corpo e si è trasformato in qualcosa di molto più grande: mi ha insegnato ad ascoltarmi, a rispettarmi, a riconoscere i miei limiti senza considerarli ostacoli e  a scoprire una forza che non sapevo di avere, dentro e fuori dal tappetino.
               </p>
 
               <p className="text-sm sm:text-base text-[#133C37]/80 leading-relaxed">
